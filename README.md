@@ -10,6 +10,9 @@
 
 ![Skills](https://skillicons.dev/icons?i=git,github,gitlab,arduino,raspberrypi)
 
+
+![Skills](https://skillicons.dev/icons?i=arduino,raspberrypi)
+
 ![Skills](https://skillicons.dev/icons?i=linux,ubuntu,kali)
 ---
 
