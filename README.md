@@ -1,6 +1,9 @@
 Студент 3 курса IT-направления, увлекающийся, серверами, сетями, ОС, информационной безопасностью и системным программированием.
+
 ---
+
 ## Технологический стек:
+
 ![Skills](https://skillicons.dev/icons?i=c,cpp,python,bash,java,js,html,css)
 
 ![Skills](https://skillicons.dev/icons?i=docker,nginx)
@@ -10,7 +13,9 @@
 ![Skills](https://skillicons.dev/icons?i=arduino,raspberrypi)
 
 ![Skills](https://skillicons.dev/icons?i=linux,ubuntu,kali)
+
 ---
+
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RaspberryWeinerDog&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
