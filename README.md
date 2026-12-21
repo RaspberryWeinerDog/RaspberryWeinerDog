@@ -5,33 +5,27 @@
 
 Увлекаюсь системным и низкоуровневым программированием, компьютерными сетями, серверной инфраструктурой и информационной безопасностью.
 
-## Технологический стек
-
-### Языки программирования
-
+## Технологический стек:
+### Языки программирования:
 **Уверенное владение**
 
 ![Skills](https://skillicons.dev/icons?i=c,cpp,bash,python)
-
 **Есть опыт разработки, но только в рамках учебных проектов**
 
 ![Skills](https://skillicons.dev/icons?i=js,html,css,java)
-
 ### Операционные системы
 
 ![Skills](https://skillicons.dev/icons?i=linux,ubuntu,kali)
-
 ### Серверные технологии и контейнеризация
 
 ![Skills](https://skillicons.dev/icons?i=docker,nginx)
-
 ### Прочее
 ![Skills](https://skillicons.dev/icons?i=git,github,gitlab)
 ![Skills](https://skillicons.dev/icons?i=arduino,raspberrypi)
 
 ---
 
-## GitHub Statistics
+## Статистика Гитхаб:
 
 <div align="center">
 
