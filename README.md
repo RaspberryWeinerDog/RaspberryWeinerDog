@@ -10,6 +10,7 @@
 **Уверенное владение**
 
 ![Skills](https://skillicons.dev/icons?i=c,cpp,bash,python)
+
 **Есть опыт разработки, но только в рамках учебных проектов**
 
 ![Skills](https://skillicons.dev/icons?i=js,html,css,java)
